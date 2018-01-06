@@ -7,7 +7,7 @@
 ## Differences
 
 1.  檔案目錄，更便於管理與自動化
-2.  引註格式，使用 Chicago Author-Date (目前 AEA, APSA, ASA 的期刊使用的格式似乎都與此十分類似)
+2.  引註格式，使用 [Chicago Author-Date](http://www.chicagomanualofstyle.org/tools_citationguide/citation-guide-2.html) (目前 AEA, APSA, ASA 的期刊使用的格式似乎都與此十分類似)
 3.  加入附錄，並置於參考文獻之後
 4.  章節、圖、表之超連結，使讀者更易閱讀
 5.  可加入待辦清單，使作者容易追蹤進度
