@@ -1,6 +1,6 @@
 # 臺灣大學碩博士論文 XeLaTeX 模版 (社會科學)
 
-這個模版修改自 [Tz-Huan Huang 的 ntu-thesis](https://github.com/tzhuan/ntu-thesis)，供社會科學或主要使用 Chicago Author-Date 引註格式之學科排版其碩博士論文。
+這個模版修改自 [Tz-Huan Huang](https://github.com/tzhuan) 的 [ntu-thesis](https://github.com/tzhuan/ntu-thesis)，供社會科學或主要使用 Chicago Author-Date 引註格式之學科排版其碩博士論文。
 
 
 
@@ -119,4 +119,4 @@
 
 ## Acknowledgements
 
-再次感謝 [Tz-Huan Huang](https://github.com/tzhuan/ntu-thesis) 貢獻了這個模版的[原型](https://github.com/tzhuan/ntu-thesis)。
+再次感謝 [Tz-Huan Huang](https://github.com/tzhuan) 貢獻了這個模版的[原型](https://github.com/tzhuan/ntu-thesis)。
