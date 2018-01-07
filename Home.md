@@ -52,7 +52,7 @@
 -   `tables/`: 放置表格
 -   `bib/`: 放置參考文獻檔案 `thesis.bib` 與樣式 `thesis_style.bst`
 -   `demo/`: 各系統預設字型排版結果
--   `Makefile`: 供 GNU Make 使用，如果您不知道 `make` 是什麼，您可以不管它。
+-   `Makefile`: 供 GNU Make 使用，如果您不知道 `make` 是什麼，您可以不管它
 
 
 
