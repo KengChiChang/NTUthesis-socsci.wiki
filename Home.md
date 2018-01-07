@@ -17,14 +17,14 @@
 
 ## Demo
 
-字型相容性也許是 XeLaTeX 最複雜的一環。底下展示使用各系統提供之字型的排版結果。
+使用 XeLaTeX 的優點就是簡化複雜的字型安裝流程，可以使用自己電腦系統裡安裝的字型。然而，每台電腦安裝的字型又略有不同，使得模版不可能通用。底下先展示使用各系統提供之字型的排版結果。
 
 -   使用 Mac 系統所附字型 [Times New Roman (Serif) + Arial (Sans) + Monaco (Mono) + Songti TC (中)](https://cdn.rawgit.com/KengChiChang/ntuthesis-socsci/53836a00/demo/thesis-mac-system-font.pdf)
 -   使用 Windows 系統所附字型 [Times New Roman (Serif) + Arial (Sans) + Lucida Console (Mono) + 標楷體 (中)](https://cdn.rawgit.com/KengChiChang/ntuthesis-socsci/53836a00/demo/thesis-windows-system-font.pdf)
 -   使用 Linux 系統所附字型 [DejaVu Serif (Serif) + DejaVu Sans (Sans) + DejaVu Sans Mono (Mono) + WenQuanYi Zen Hei (中)](https://cdn.rawgit.com/KengChiChang/ntuthesis-socsci/53836a00/demo/thesis-linux-system-font.pdf)
 
-當然如果你有自己喜歡的字體搭配，也可以自行調整，但須自行取得並安裝字型到你的系統上。
-雖然學校名目上規定 Times New Roman + 標楷體，但實際上似乎不是強制的。例如：
+當然如果你有自己喜歡的字型搭配，也可以自行調整，但須自行取得並安裝字型到你的系統上。
+此外，雖然學校名目上規定 Times New Roman + 標楷體，但實際上似乎不是強制的。例如：
 
 -   使用 [Mercury (Serif) + Latin Modern Sans (Sans) + Operator Mono (Mono) + Songti TC (中)](https://cdn.rawgit.com/KengChiChang/ntuthesis-socsci/53836a00/demo/thesis-mercury-text-font.pdf)
 
