@@ -17,7 +17,7 @@
 
 ## Demo
 
-使用 XeLaTeX 的優點就是簡化複雜的字型安裝流程，可以使用自己電腦系統裡安裝的字型。然而，每台電腦安裝的字型又略有不同，使得模版不可能通用。底下先展示使用各系統提供之字型 (Serif, Sans-serif, Mono, 與中文字型搭配) 的排版結果。
+使用 XeLaTeX 的優點就是省去複雜的字型安裝流程，可以直接使用自己電腦系統裡安裝的字型。然而，每台電腦安裝的字型略有不同，使得模版不可能通用。底下先展示使用各系統提供之字型 (Serif, Sans-serif, Mono, 與中文字型搭配) 的排版結果。
 
 -   使用 Mac 系統所附字型 [Times New Roman + Arial + Monaco + Songti TC](https://cdn.rawgit.com/KengChiChang/ntuthesis-socsci/53836a00/demo/thesis-mac-system-font.pdf)
 -   使用 Windows 系統所附字型 [Times New Roman + Arial + Lucida Console + 標楷體](https://cdn.rawgit.com/KengChiChang/ntuthesis-socsci/53836a00/demo/thesis-windows-system-font.pdf)
