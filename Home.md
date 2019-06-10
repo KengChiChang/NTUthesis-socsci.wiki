@@ -34,7 +34,7 @@
 
 -   LaTeX 套件：請安裝包含 XeLaTeX 的套件，如 MacTeX, TeX Live, MiKTeX 等
 -   編輯器：請使用支援 UTF-8 編碼的文字編輯器
--   一個在各平台都通用且好用的組合是 XeLaTeX + Sublime Text + LaTeXTools，可參考此[教學](https://hackmd.io/s/BkofmdOV-)
+-   一個在各平台都通用且好用的組合是 XeLaTeX + Sublime Text + LaTeXTools，可參考此[教學](https://www.readern.com/sublime-text-latex-chinese-under-mac.html)
 -   GNU Make (非必要)：如果您的系統有 GNU Make，您可以直接使用本模版提供的 Makefile
 
 
